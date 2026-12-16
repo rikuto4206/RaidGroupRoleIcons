@@ -1,8 +1,22 @@
-## Interface: 120000, 120001
-## Version: 1.0.3
+## Interface: 120107
+## Version: 1.0.4
 ## Title: RaidGroupRoleIcons
 ## Notes: Displays role icons next to players names in the raid panel
 ## Author: Riku
+## IconAtlas: UI-LFG-RoleIcon-DPS
+## Category: Dungeons & Raids
+## Category-deDE: Dungeons & Schlachtzüge
+## Category-esES: Mazmorras y bandas
+## Category-esMX: Calabozos y bandas
+## Category-frFR: Donjons et raids
+## Category-itIT: Spedizioni e incursioni
+## Category-koKR: 던전 및 공격대
+## Category-ptBR: Masmorras e Raides
+## Category-ruRU: Подземелья и рейды
+## Category-zhCN: 地下城和团队副本
+## Category-zhTW: 地城與團隊
+## X-Website: https://www.curseforge.com/wow/addons/raidgrouproleicons
+## X-License: MIT
 ## SavedVariables: RaidGroupRoleIcons
 
 RaidGroupRoleIcons.lua
